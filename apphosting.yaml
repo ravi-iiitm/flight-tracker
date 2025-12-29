@@ -1,0 +1,4 @@
+kind: "AppHostingYaml"
+apiVersion: "v1alpha"
+# App Hosting configuration for the flight-tracker app
+# No explicit environment variables required for now
